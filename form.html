@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Form</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto|Sriracha&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <img class="bg" src="bg.jpg" alt="image">
+  <div class="container">
+    <h1>Welcome to the Travel Form</h1>
+    <p>Enter your details to help us plan your trip.</p>
+
+    <form action="index.php" method="post">
+      <input type="text" name="Name" placeholder="Enter your Name" required>
+      <input type="text" name="Age" placeholder="Enter your Age" required>
+      <input type="text" name="Gender" placeholder="Enter your Gender" required>
+      <input type="text" name="Ph" placeholder="Enter your Phone Number" required>
+      <input type="email" name="email" placeholder="Enter your Email" required>
+      <input type="text" name="dest" placeholder="Enter your Travel Destination" required>
+      <input type="date" name="date" required>
+      <textarea name="desc" cols="30" rows="10" placeholder="Enter any other information here."></textarea>
+      <button class="btn">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
